@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>黃小胖的離職倒數日</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFFCF6;--ink:#3E3A39;--coral:#F2A497;--yellow:#F6D27A;--aqua:#A8D3E6;--green:#B9DAA5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Huninn","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.5}
+main{max-width:480px;margin:0 auto;padding:20px 16px 36px;display:grid;gap:16px}
+.card{border:3px solid var(--ink);border-radius:28px;background:var(--paper);padding:18px}
+h1{margin:0;font-size:1.35rem;font-weight:400}
+.sub{margin:2px 0 0;font-size:.9rem}
+.hero{background:var(--aqua);padding:8px 8px 0;overflow:hidden}
+.hero svg{display:block;width:100%;height:auto}
+.count{background:var(--yellow);text-align:center}
+.tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+.tabs button{font:inherit;color:var(--ink);background:var(--paper);border:3px solid var(--ink);border-radius:999px;padding:4px 14px;cursor:pointer;min-height:40px}
+.tabs button[aria-pressed="true"]{background:var(--coral)}
+.num{font-size:4.6rem;line-height:1.1;display:inline-block}
+.unit{font-size:1.2rem;margin-left:4px}
+.msg{margin:4px 0 0;font-size:1rem}
+.bounce{animation:bounce .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bounce{0%{transform:scale(.5) translateY(18px)}55%{transform:scale(1.18) translateY(-8px)}100%{transform:none}}
+.bar{height:24px;border:3px solid var(--ink);border-radius:999px;background:var(--paper);overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;background:var(--green);border-right:3px solid var(--ink);width:0;transition:width .8s ease}
+.small{font-size:.85rem;display:flex;justify-content:space-between;gap:8px}
+h2{margin:0 0 10px;font-size:1.1rem;font-weight:400}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+li{display:flex;align-items:center;gap:10px;border:3px solid var(--ink);border-radius:18px;padding:8px 12px}
+li b{font-weight:400;flex:1}
+li .dot{width:20px;height:20px;border:3px solid var(--ink);border-radius:50%;background:var(--paper);flex:none}
+li.done{background:var(--green)}li.done .dot{background:var(--coral)}
+li.next{background:var(--yellow)}
+li small{font-size:.8rem}
+.foot{text-align:center;font-size:.8rem;margin:0}
+.float{animation:float 4s ease-in-out infinite}
+.float2{animation:float 5s ease-in-out -2s infinite}
+.sway{transform-origin:50% 100%;animation:sway 4.5s ease-in-out infinite}
+.wave{transform-origin:0 100%;animation:wave 1.8s ease-in-out infinite}
+.cloud{animation:drift 9s ease-in-out infinite alternate}
+@keyframes float{50%{transform:translateY(-7px)}}
+@keyframes sway{50%{transform:rotate(4deg)}}
+@keyframes wave{50%{transform:rotate(-16deg)}}
+@keyframes drift{to{transform:translateX(14px)}}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<main>
+<header class="card" style="background:var(--coral)">
+ <h1>黃小胖的離職倒數日</h1>
+ <p class="sub">南亞科 ・ 預計 2027/7/31 揮手說再見</p>
+</header>
+
+<section class="card hero" aria-label="離職插圖">
+<svg viewBox="0 0 360 250" role="img" aria-label="黃小胖抱著紙箱，旁邊有出口門、氣球與紙飛機">
+ <g class="cloud"><ellipse cx="70" cy="42" rx="30" ry="12" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/></g>
+ <g class="cloud" style="animation-delay:-4s"><ellipse cx="250" cy="30" rx="26" ry="10" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/></g>
+ <!-- door -->
+ <g>
+  <rect x="236" y="70" width="86" height="140" rx="16" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+  <rect x="248" y="96" width="62" height="100" rx="10" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+  <circle cx="256" cy="150" r="5" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
+  <rect x="254" y="76" width="50" height="16" rx="8" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+  <text x="279" y="89" font-size="11" text-anchor="middle" fill="#3E3A39" font-family="Huninn,sans-serif">EXIT</text>
+ </g>
+ <!-- ground -->
+ <rect x="0" y="210" width="360" height="40" fill="#B9DAA5"/>
+ <line x1="0" y1="210" x2="360" y2="210" stroke="#3E3A39" stroke-width="3"/>
+ <!-- cactus -->
+ <g class="sway">
+  <rect x="22" y="160" width="26" height="52" rx="13" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+  <path d="M22 182 h-8 a6 6 0 0 1 -6 -6 v-14" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="35" cy="150" r="0" />
+ </g>
+ <!-- balloon with badge -->
+ <g class="float">
+  <path d="M180 120 q-6 24 6 44" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="180" cy="92" rx="26" ry="30" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
+  <text x="180" y="98" font-size="16" text-anchor="middle" fill="#3E3A39" font-family="Huninn,sans-serif">Bye</text>
+ </g>
+ <!-- paper plane -->
+ <g class="float2">
+  <path d="M96 58 L146 40 L120 78 L113 62 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M113 62 L146 40" stroke="#3E3A39" stroke-width="3" fill="none"/>
+ </g>
+ <!-- character -->
+ <g class="float" style="animation-duration:3s">
+  <ellipse cx="110" cy="196" rx="44" ry="8" fill="#3E3A39" opacity=".12"/>
+  <!-- legs -->
+  <rect x="88" y="176" width="16" height="30" rx="8" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+  <rect x="116" y="176" width="16" height="30" rx="8" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+  <!-- body -->
+  <ellipse cx="110" cy="146" rx="38" ry="40" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
+  <!-- tie/ID -->
+  <rect x="98" y="132" width="24" height="32" rx="6" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+  <circle cx="110" cy="142" r="4" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2"/>
+  <!-- head -->
+  <circle cx="110" cy="96" r="26" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+  <circle cx="100" cy="94" r="3" fill="#3E3A39"/><circle cx="120" cy="94" r="3" fill="#3E3A39"/>
+  <path d="M101 104 q9 9 18 0" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="92" cy="102" r="5" fill="#F2A497" opacity=".8"/><circle cx="128" cy="102" r="5" fill="#F2A497" opacity=".8"/>
+  <!-- waving arm -->
+  <g class="wave"><path d="M146 138 q18 -8 20 -34" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="166" cy="102" r="7" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/></g>
+  <!-- box -->
+  <rect x="52" y="146" width="50" height="38" rx="8" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
+  <path d="M52 158 h50" stroke="#3E3A39" stroke-width="3"/>
+  <path d="M64 146 l-4 -14 M90 146 l6 -16" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="60" cy="128" r="6" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+  <rect x="88" y="120" width="14" height="12" rx="3" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
+ </g>
+</svg>
+</section>
+
+<section class="card count" aria-live="polite">
+ <div class="tabs" role="group" aria-label="切換單位">
+  <button data-u="day" aria-pressed="true">天</button>
+  <button data-u="week" aria-pressed="false">週</button>
+  <button data-u="work" aria-pressed="false">上班日</button>
+  <button data-u="hour" aria-pressed="false">小時</button>
+ </div>
+ <div><span class="num" id="num">0</span><span class="unit" id="unit">天</span></div>
+ <p class="msg" id="msg"></p>
+</section>
+
+<section class="card">
+ <h2>這一年的進度</h2>
+ <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="bar"><i id="fill"></i></div>
+ <div class="small"><span id="pct"></span><span>終點 2027/7/31</span></div>
+</section>
+
+<section class="card" style="background:var(--green)">
+ <h2>倒數里程碑</h2>
+ <ul id="ms"></ul>
+</section>
+
+<p class="foot">上班日以週一至週五計算，未扣除國定假日 ☺</p>
+</main>
+<script>
+(function(){
+ var T=new Date(2027,6,31), S=new Date(2026,7,1), DAY=864e5;
+ var unit="day", numEl=document.getElementById("num"), unitEl=document.getElementById("unit"), msgEl=document.getElementById("msg");
+ function today(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate());}
+ function days(){return Math.round((T-today())/DAY);}
+ function workdays(){var d=today(),c=0;while(d<=T){var w=d.getDay();if(w>0&&w<6)c++;d=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1);}return c;}
+ function val(){
+  var d=days();if(d<0)return 0;
+  if(unit==="day")return d;
+  if(unit==="week")return Math.floor(d/7);
+  if(unit==="work")return workdays();
+  var n=new Date();return Math.max(0,Math.floor((new Date(2027,6,31,23,59,59)-n)/36e5));
+ }
+ var names={day:"天",week:"週",work:"個上班日",hour:"小時"};
+ function render(bounce){
+  var d=days();
+  numEl.textContent=val().toLocaleString("en-US");
+  unitEl.textContent=names[unit];
+  msgEl.textContent=d<0?"已經自由啦，新生活加油！":d===0?"就是今天！帶著紙箱走出大門吧":d<=30?"最後衝刺，連咖啡都變甜了":d<=100?"個位數的倍數正在逼近":"還有一段路，慢慢收拾心情";
+  if(bounce){numEl.classList.remove("bounce");void numEl.offsetWidth;numEl.classList.add("bounce");}
+  var p=Math.max(0,Math.min(100,(today()-S)/(T-S)*100));
+  document.getElementById("fill").style.width=p+"%";
+  document.getElementById("pct").textContent="已走完 "+p.toFixed(1)+"%";
+  document.getElementById("bar").setAttribute("aria-valuenow",Math.round(p));
+ }
+ document.querySelectorAll(".tabs button").forEach(function(b){
+  b.addEventListener("click",function(){
+   unit=b.dataset.u;
+   document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+   render(true);
+  });
+ });
+ numEl.addEventListener("click",function(){render(true);});
+ var ms=[200,100,50,30,7,1,0],list=document.getElementById("ms"),d0=days(),nextDone=false;
+ ms.forEach(function(k){
+  var dt=new Date(T.getFullYear(),T.getMonth(),T.getDate()-k);
+  var done=days()<=k, li=document.createElement("li");
+  var isNext=false;
+  if(!done&&!nextDone){}
+  li.className=done?"done":"";
+  li.innerHTML='<span class="dot"></span><b>'+(k===0?"離職日":"倒數 "+k+" 天")+'</b><small>'+dt.getFullYear()+"/"+(dt.getMonth()+1)+"/"+dt.getDate()+"</small>";
+  list.appendChild(li);
+ });
+ var pend=[].filter.call(list.children,function(l){return l.className!=="done";});
+ if(pend.length)pend[0].className="next";
+ render(false);
+ setInterval(function(){render(false);},60000);
+})();
+</script>
+</body>
+</html>
